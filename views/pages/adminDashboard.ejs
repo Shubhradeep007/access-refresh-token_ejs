@@ -1,0 +1,42 @@
+<%- include("./../layout/header") %>
+
+    <%- include("./../layout/navbar") %>
+
+        <div class="container mt-4">
+            <h3 class="mb-4 fw-bold" style="color: var(--text-primary);">Admin Dashboard</h3>
+
+            <div class="card minimal-card text-light pb-2">
+                <div class="card-header bg-transparent fw-bold pt-3 pb-3" style="color: var(--text-primary); border-bottom: 1px solid var(--border-color);">
+                    User Listing
+                </div>
+
+                <div class="table-responsive p-3">
+                    <table class="table table-hover table-borderless text-light mb-0" style="background: transparent;">
+                        <thead>
+                            <tr>
+                                <th style="color: var(--text-secondary); font-weight: 500;">Name</th>
+                                <th style="color: var(--text-secondary); font-weight: 500;">Email</th>
+                                <th style="color: var(--text-secondary); font-weight: 500;">Role</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <% users.forEach(u=> { %>
+                                <tr>
+                                    <td class="align-middle" style="color: var(--text-primary);">
+                                        <%= u.name %>
+                                    </td>
+                                    <td class="align-middle" style="color: var(--text-primary);">
+                                        <%= u.email %>
+                                    </td>
+                                    <td class="align-middle">
+                                        <span class="minimal-badge"><%= u.role %></span>
+                                    </td>
+                                </tr>
+                                <% }) %>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <%- include("./../layout/footer") %>

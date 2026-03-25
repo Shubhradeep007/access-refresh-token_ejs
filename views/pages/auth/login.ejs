@@ -1,0 +1,29 @@
+<%- include("./../../layout/header") %>
+
+    <div class="container d-flex justify-content-center align-items-center vh-100">
+        <div class="card minimal-card p-4 text-light" style="width: 400px;">
+            <h3 class="text-center mb-4 fw-bold" style="color: var(--text-primary);">Welcome Back</h3>
+
+                    <form action="/auth/login" method="post">
+                        <div class="mb-3">
+                            <label class="form-label text-light fw-bold" style="font-size: 0.9rem;">Email Address</label>
+                            <input class="form-control minimal-input" type="email" name="email" required placeholder="name@example.com">
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label text-light fw-bold" style="font-size: 0.9rem;">Password</label>
+                            <input class="form-control minimal-input" type="password" name="password" required placeholder="••••••••">
+                        </div>
+
+                        <button class="minimal-btn w-100 mt-2">Login</button>
+                    </form>
+                    
+                    <div class="text-center mt-4">
+                        <p class="mb-0" style="color: var(--text-secondary); font-size: 0.9rem;">Don't have an account? 
+                            <a href="/auth/view/register" style="color: var(--text-primary); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--border-color); padding-bottom: 2px;">Register</a>
+                        </p>
+                    </div>
+        </div>
+    </div>
+
+    <%- include("./../../layout/footer") %>
